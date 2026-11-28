@@ -8,6 +8,9 @@
 ![Scikit-Learn](https://img.shields.io/badge/Forecasting-Scikit_Learn-F7931E?logo=scikitlearn)
 ![Streamlit](https://img.shields.io/badge/Ops_Dashboard-Streamlit-FF4B4B?logo=streamlit)
 
+# Demo Video
+https://github.com/user-attachments/assets/34d42843-c60c-4557-9fe9-717b015ac4d7 
+
 ---
 
 ## 1. Executive Summary & Business Problem
