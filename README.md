@@ -9,7 +9,7 @@
 ![Streamlit](https://img.shields.io/badge/Ops_Dashboard-Streamlit-FF4B4B?logo=streamlit)
 
 # Demo Video
-https://github.com/user-attachments/assets/34d42843-c60c-4557-9fe9-717b015ac4d7 
+https://github.com/user-attachments/assets/aaf567ba-0f56-43ac-8d80-c082c594b03c
 
 ---
 
