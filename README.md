@@ -1,6 +1,6 @@
 # Multi-Warehouse Inventory Sync & Automated Reorder Middleware
 
-> **An event-driven integration middleware connecting multi-channel e-commerce storefronts with an open-source ERP (Odoo)—eliminating 24-hour CSV batch lag, preventing stockout penalties, and automating purchase order generation.**
+> **An event-driven integration middleware connecting multi-channel e-commerce storefronts with an open-source ERP (Odoo) eliminating 24-hour CSV batch lag, preventing stockout penalties, and automating purchase order generation.**
 
 ![Node.js / Python](https://img.shields.io/badge/Middleware-FastAPI_%2F_Python-009688?logo=fastapi)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16-Row_Level_Locking-336791?logo=postgresql)
